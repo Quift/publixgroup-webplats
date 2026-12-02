@@ -81,7 +81,7 @@ Markkinajohtaja säätiöiden hakemustenhallintajärjestelmissä, mikä vahvista
 
 ## PubliX Group toivottaa Tidvisin tervetulleeksi
 
-Digitaalisten hoitoratkaisujen vahvistaminen Pohjoismaissa: Tidvis kehittää sosiaalipalvelujen alustoja, auttaen kuntia hallitsemaan asiakastyötä ja vaatimustenmukaisuutta.
+Digitaalisten hoitoratkaisujen vahvistaminen Pohjoismaissa: Tidvis kehittää toiminnanohjausjärjestelmää ruotsalaisille henkilökohtaisen avun ja LSS-palvelujen tuottajille: työvuorosuunnittelu, työajanseuranta, palkanlaskenta ja dokumentointi.
 
 [Lue lisää](https://publixgroup.io/fi/news/tidvis.html)
 

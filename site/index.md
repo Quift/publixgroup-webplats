@@ -15,7 +15,7 @@ We partner with founders who've built great software for the public sector and h
 
 [Why founders choose PubliX](https://publixgroup.io/why-publix.html)
 
-6 founder-led companies already in the group
+7 founder-led companies already in the group
 
 ~100
 
@@ -29,11 +29,11 @@ Finnish wellbeing services counties
 
 Danish public-sector customers
 
-70+
+80+
 
 Employees across the group
 
-SEK 120M+
+SEK 140M+
 
 Annual revenue
 
@@ -132,11 +132,11 @@ Ready to grow beyond your home market?
 
 Your product works in your home market. It could work across Europe. But international expansion requires **market knowledge, legal expertise, and localisation capabilities** that are hard to build from scratch.
 
-PubliX already has **pan-Nordic presence** and is currently expanding into Northern Europe, the British and the DACH region. We bring market intelligence, legal frameworks, language capabilities and marketing expertise that make it possible for our companies to launch in new markets.
+PubliX already has a **pan-Nordic presence** and a company in the UK, and is expanding further into Northern Europe and the DACH region. We bring market intelligence, legal frameworks, language capabilities and marketing expertise that make it possible for our companies to launch in new markets.
 
 The European public sector is a massive, under-digitised market. We help you get there.
 
--   Active operations in Sweden, Finland and Denmark today
+-   Active operations in Sweden, Finland, Denmark and the UK today
 -   Market intelligence and regulatory mapping for European expansion
 -   Legal expertise for new jurisdictions and public procurement
 -   Localisation: language, marketing and cultural adaptation

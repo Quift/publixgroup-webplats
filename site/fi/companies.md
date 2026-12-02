@@ -45,7 +45,7 @@ Harri Tanner
 
 Toimitusjohtaja
 
-Helsinki, Suomi [aspicore.com](https://aspicore.com/)
+Espoo, Suomi [aspicore.com](https://aspicore.com/)
 
 Hoitoalan sijaisjärjestelyt
 
@@ -57,7 +57,7 @@ Janne Salmi
 
 Perustajaosakas ja toimitusjohtaja
 
-Helsinki, Suomi [sotender.fi](https://sotender.fi/)
+Pori, Suomi [sotender.fi](https://sotender.fi/)
 
 Rikoksentorjunta
 

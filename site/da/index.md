@@ -15,7 +15,7 @@ Vi samarbejder med stiftere, der har bygget fantastisk software til den offentli
 
 [Hvorfor stiftere vælger PubliX](https://publixgroup.io/da/why-publix.html)
 
-6 stifterledede virksomheder allerede i gruppen
+7 stifterledede virksomheder allerede i gruppen
 
 ~100
 
@@ -29,11 +29,11 @@ Finske velfærdsområder
 
 Danske offentlige kunder
 
-70+
+80+
 
 Medarbejdere i gruppen
 
-SEK 120M+
+SEK 140M+
 
 Årlig omsætning
 
@@ -132,11 +132,11 @@ Klar til at vokse ud over dit hjemmemarked?
 
 Dit produkt fungerer på dit hjemmemarked. Det kunne fungere i hele Europa. Men international ekspansion kræver **markedskendskab, juridisk ekspertise og lokaliseringskapaciteter**, der er svære at opbygge fra bunden.
 
-PubliX har allerede en **pan-nordisk tilstedeværelse** og ekspanderer i øjeblikket i Nordeuropa, Storbritannien og DACH-regionen. Vi bringer markedsindsigt, juridiske rammer, sprogkompetencer og markedsføringsekspertise, som gør det muligt for vores virksomheder at lancere på nye markeder.
+PubliX har allerede en **pan-nordisk tilstedeværelse** og en virksomhed i Storbritannien, og ekspanderer videre i Nordeuropa og DACH-regionen. Vi bringer markedsindsigt, juridiske rammer, sprogkompetencer og markedsføringsekspertise, som gør det muligt for vores virksomheder at lancere på nye markeder.
 
 Den europæiske offentlige sektor er et massivt, underdigitaliseret marked. Vi hjælper dig med at nå dertil.
 
--   Aktiv drift i Sverige, Finland og Danmark i dag
+-   Aktiv drift i Sverige, Finland, Danmark og Storbritannien i dag
 -   Markedsindsigt og lovgivningskortlægning for europæisk ekspansion
 -   Juridisk ekspertise for nye jurisdiktioner og offentlige udbud
 -   Lokalisering: sprog, markedsføring og kulturel tilpasning

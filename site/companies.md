@@ -45,7 +45,7 @@ Harri Tanner
 
 CEO
 
-Helsinki, Finland [aspicore.com](https://aspicore.com/)
+Espoo, Finland [aspicore.com](https://aspicore.com/)
 
 Healthcare staffing
 
@@ -57,7 +57,7 @@ Janne Salmi
 
 Co-Founder & CEO
 
-Helsinki, Finland [sotender.fi](https://sotender.fi/)
+Pori, Finland [sotender.fi](https://sotender.fi/)
 
 Crime prevention
 

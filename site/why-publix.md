@@ -27,11 +27,11 @@ Finnish wellbeing services counties
 
 Danish public-sector customers
 
-70+
+80+
 
 Employees across the group
 
-SEK 120M+
+SEK 140M+
 
 Annual revenue
 

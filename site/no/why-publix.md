@@ -27,11 +27,11 @@ Finske velferdsområder
 
 Danske offentlige kunder
 
-70+
+80+
 
 Ansatte i gruppen
 
-SEK 120M+
+SEK 140M+
 
 Årlig omsetning
 

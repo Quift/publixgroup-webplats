@@ -45,7 +45,7 @@ Harri Tanner
 
 vd
 
-Helsinki, Finland [aspicore.com](https://aspicore.com/)
+Esbo, Finland [aspicore.com](https://aspicore.com/)
 
 Vårdbemanning
 
@@ -57,7 +57,7 @@ Janne Salmi
 
 Medgrundare & vd
 
-Helsinki, Finland [sotender.fi](https://sotender.fi/)
+Björneborg, Finland [sotender.fi](https://sotender.fi/)
 
 Brottsförebyggande
 

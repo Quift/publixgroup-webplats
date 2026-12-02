@@ -45,7 +45,7 @@ Harri Tanner
 
 CEO
 
-Helsinki, Finnland [aspicore.com](https://aspicore.com/)
+Espoo, Finnland [aspicore.com](https://aspicore.com/)
 
 Personaldisposition im Gesundheitswesen
 
@@ -57,7 +57,7 @@ Janne Salmi
 
 Mitgründer & CEO
 
-Helsinki, Finnland [sotender.fi](https://sotender.fi/)
+Pori, Finnland [sotender.fi](https://sotender.fi/)
 
 Kriminalprävention
 

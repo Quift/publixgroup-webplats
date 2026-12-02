@@ -27,11 +27,11 @@ Finska välfärdsområden
 
 Danska offentliga kunder
 
-70+
+80+
 
 Anställda i gruppen
 
-SEK 120M+
+SEK 140M+
 
 Årliga intäkter
 

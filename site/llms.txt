@@ -36,7 +36,7 @@ Every page is also available as Markdown: replace `.html` with `.md` (`/` → `/
 - [PubliX Group partners with Koivu Solutions (Sotender)](https://publixgroup.io/news/koivu-solutions-sotender.html): A modern SaaS solution for connecting healthcare workers with open shifts, increasing reach and reducing costs for healthcare providers.
 - [PubliX Group enters Finland through partnership with Aspicore](https://publixgroup.io/news/aspicore.html): A full-service software provider within grant management, marking PubliX Group's expansion into the Finnish market.
 - [PubliX Group partners with digiPlant](https://publixgroup.io/news/digiplant.html): A market leader within application management systems for foundations, strengthening PubliX's position in the grant management vertical.
-- [PubliX Group welcomes Tidvis](https://publixgroup.io/news/tidvis.html): Strengthening digital care solutions in the Nordics: Tidvis develops platforms for social services, helping municipalities manage case work and compliance.
+- [PubliX Group welcomes Tidvis](https://publixgroup.io/news/tidvis.html): Strengthening digital care solutions in the Nordics: Tidvis develops the operations system for Swedish personal assistance and LSS providers, covering scheduling, time reporting, payroll and documentation.
 
 ## Other languages
 

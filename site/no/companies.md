@@ -45,7 +45,7 @@ Harri Tanner
 
 Administrerende direktør
 
-Helsingfors, Finland [aspicore.com](https://aspicore.com/)
+Esbo, Finland [aspicore.com](https://aspicore.com/)
 
 Vikarhåndtering i helse
 
@@ -57,7 +57,7 @@ Janne Salmi
 
 Medgründer & administrerende direktør
 
-Helsingfors, Finland [sotender.fi](https://sotender.fi/)
+Björneborg, Finland [sotender.fi](https://sotender.fi/)
 
 Kriminalitetsforebygging
 

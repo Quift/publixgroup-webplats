@@ -15,7 +15,7 @@ Teemme yhteistyötä perustajien kanssa, jotka ovat rakentaneet erinomaisia ohje
 
 [Miksi perustajat valitsevat PubliXin](https://publixgroup.io/fi/why-publix.html)
 
-Jo 6 perustajavetoista yritystä ryhmässä
+Jo 7 perustajavetoista yritystä ryhmässä
 
 ~100
 
@@ -29,11 +29,11 @@ Suomalaista hyvinvointialuetta
 
 Tanskalaista julkista asiakasta
 
-70+
+80+
 
 Työntekijää koko ryhmässä
 
-Yli 120 milj. SEK
+Yli 140 milj. SEK
 
 Vuotuinen liikevaihto
 
@@ -132,11 +132,11 @@ Valmis kasvamaan kotimarkkinasi ulkopuolelle?
 
 Tuotteesi toimii kotimarkkinoillasi. Se voisi toimia koko Euroopassa. Kansainvälinen laajentuminen vaatii kuitenkin **markkinatuntemusta, juridista osaamista ja lokalisointikykyjä**, joita on vaikea rakentaa tyhjästä.
 
-PubliX on jo **läsnä Pohjoismaissa** ja laajentuu parhaillaan Pohjois-Eurooppaan, Britanniaan ja DACH-alueelle. Tuomme markkinatietoa, juridisia puitteita, kieliosaamista ja markkinointiasiantuntemusta, jotka mahdollistavat yritystemme lanseeraukset uusilla markkinoilla.
+PubliX on jo **läsnä Pohjoismaissa** ja Isossa-Britanniassa, ja laajentuu edelleen Pohjois-Eurooppaan ja DACH-alueelle. Tuomme markkinatietoa, juridisia puitteita, kieliosaamista ja markkinointiasiantuntemusta, jotka mahdollistavat yritystemme lanseeraukset uusilla markkinoilla.
 
 Euroopan julkinen sektori on valtava, alidigitalisoitu markkina. Me autamme sinua pääsemään sinne.
 
--   Aktiivista toimintaa nykyään Ruotsissa, Suomessa ja Tanskassa
+-   Aktiivista toimintaa nykyään Ruotsissa, Suomessa, Tanskassa ja Isossa-Britanniassa
 -   Markkinatieto ja sääntelyn kartoitus Euroopan laajentumista varten
 -   Juridinen osaaminen uusilla lainkäyttöalueilla ja julkisissa hankinnoissa
 -   Lokalisointi: kieli, markkinointi ja kulttuurinen mukauttaminen

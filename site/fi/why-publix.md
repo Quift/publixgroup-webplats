@@ -27,11 +27,11 @@ Suomalaista hyvinvointialuetta
 
 Tanskalaista julkista asiakasta
 
-70+
+80+
 
 Työntekijää koko ryhmässä
 
-Yli 120 milj. SEK
+Yli 140 milj. SEK
 
 Vuotuinen liikevaihto
 

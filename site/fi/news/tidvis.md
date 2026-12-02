@@ -1,6 +1,6 @@
 ---
 title: "PubliX Group toivottaa Tidvisin tervetulleeksi"
-description: "Vahvistaa pohjoismaisia digitaalisia hoivaratkaisuja: Tidvis kehittää alustoja sosiaalipalveluihin ja vaatimustenmukaisuuteen."
+description: "Vahvistaa pohjoismaisia digitaalisia hoivaratkaisuja: Tidvis kehittää toiminnanohjausjärjestelmää ruotsalaisille henkilökohtaisen avun ja LSS-palvelujen tuottajille: työvuorosuunnittelu, työajanseuranta, palkanlaskenta ja dokumentointi."
 url: https://publixgroup.io/fi/news/tidvis.html
 language: fi
 ---
@@ -9,7 +9,7 @@ language: fi
 
 # PubliX Group toivottaa Tidvisin tervetulleeksi
 
-Vahvistamme digitaalisia hoitoratkaisuja Pohjoismaissa: Tidvis kehittää alustoja sosiaalipalveluille auttaen kuntia hallitsemaan tapaustyötä ja vaatimustenmukaisuutta.
+Vahvistamme digitaalisia hoitoratkaisuja Pohjoismaissa: Tidvis kehittää toiminnanohjausjärjestelmää ruotsalaisille henkilökohtaisen avun ja LSS-palvelujen tuottajille: työvuorosuunnittelu, työajanseuranta, palkanlaskenta ja dokumentointi.
 
 TUKHOLMA, 25. elokuuta 2025 — PubliX Group on ostanut Tidvisin, konsernin ensimmäisen salkkuyhtiön. Vuonna 2012 perustettu Tidvis tarjoaa integroidun toiminnanohjausjärjestelmän Ruotsin sosiaalihuollon alalle, ja sen asiakkaita ovat henkilökohtaisen avun tuottajat sekä LSS-lain mukaista toimintaa harjoittavat organisaatiot.
 

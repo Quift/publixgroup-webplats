@@ -1,6 +1,6 @@
 ---
 title: "PubliX Group välkomnar Tidvis"
-description: "Stärker digitala omsorgslösningar i Norden: Tidvis utvecklar plattformar för socialtjänsten som hjälper kommuner att hantera handläggning och regelefterlevnad."
+description: "Stärker digitala omsorgslösningar i Norden: Tidvis utvecklar verksamhetssystemet för svenska assistans- och LSS-anordnare, med schemaläggning, tidrapportering, lön och dokumentation."
 url: https://publixgroup.io/sv/news/tidvis.html
 language: sv
 ---
@@ -9,7 +9,7 @@ language: sv
 
 # PubliX Group välkomnar Tidvis
 
-Stärker digitala omsorgslösningar i Norden: Tidvis utvecklar plattformar för socialtjänsten som hjälper kommuner att hantera handläggning och regelefterlevnad.
+Stärker digitala omsorgslösningar i Norden: Tidvis utvecklar verksamhetssystemet för svenska assistans- och LSS-anordnare, med schemaläggning, tidrapportering, lön och dokumentation.
 
 STOCKHOLM den 25 augusti 2025 — PubliX Group har förvärvat Tidvis, koncernens första portföljbolag. Tidvis, grundat 2012, tillhandahåller ett integrerat verksamhetssystem för den svenska sociala omsorgssektorn, med assistansanordnare och verksamheter inom LSS som kunder.
 

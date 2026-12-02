@@ -1,6 +1,6 @@
 ---
 title: "PubliX Group byder Tidvis velkommen"
-description: "Styrker digitale plejeplatforme i Norden: Tidvis udvikler løsninger for socialforvaltning, sagsbehandling og compliance."
+description: "Styrker digitale plejeplatforme i Norden: Tidvis udvikler driftssystemet for svenske udbydere af personlig assistance og LSS, med vagtplanlægning, tidsregistrering, løn og dokumentation."
 url: https://publixgroup.io/da/news/tidvis.html
 language: da
 ---
@@ -9,7 +9,7 @@ language: da
 
 # PubliX Group byder Tidvis velkommen
 
-Styrkelse af digitale omsorgsløsninger i Norden: Tidvis udvikler platforme til sociale myndigheder og hjælper kommuner med sagsbehandling og overholdelse af lovgivning.
+Styrkelse af digitale omsorgsløsninger i Norden: Tidvis udvikler driftssystemet for svenske udbydere af personlig assistance og LSS, med vagtplanlægning, tidsregistrering, løn og dokumentation.
 
 STOCKHOLM, 25. august 2025 — PubliX Group har opkøbt Tidvis, gruppens første porteføljevirksomhed. Tidvis, grundlagt i 2012, leverer et integreret forretningssystem til den svenske socialomsorgssektor og betjener leverandører af personlig assistance og organisationer, der arbejder under LSS.
 

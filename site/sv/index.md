@@ -15,7 +15,7 @@ Vi samarbetar med grundare som har byggt fantastisk mjukvara för offentlig sekt
 
 [Varför grundare väljer PubliX](https://publixgroup.io/sv/why-publix.html)
 
-6 grundarledda bolag redan i gruppen
+7 grundarledda bolag redan i gruppen
 
 ~100
 
@@ -29,11 +29,11 @@ Finska välfärdsområden
 
 Danska offentliga kunder
 
-70+
+80+
 
 Anställda i gruppen
 
-SEK 120M+
+SEK 140M+
 
 Årliga intäkter
 
@@ -132,11 +132,11 @@ Redo att växa utanför din hemmamarknad?
 
 Din produkt fungerar på din hemmamarknad. Den skulle kunna fungera över hela Europa. Men internationell expansion kräver **marknadskännedom, juridisk expertis och lokaliseringsförmåga** som är svår att bygga upp från grunden.
 
-PubliX har redan **nordisk närvaro** och expanderar för närvarande till norra Europa, Storbritannien och DACH-regionen. Vi tillför marknadsinformation, juridiska ramverk, språkkunskaper och marknadsföringsexpertis som gör det möjligt för våra bolag att lansera på nya marknader.
+PubliX har redan **nordisk närvaro** och ett bolag i Storbritannien, och expanderar vidare till norra Europa och DACH-regionen. Vi tillför marknadsinformation, juridiska ramverk, språkkunskaper och marknadsföringsexpertis som gör det möjligt för våra bolag att lansera på nya marknader.
 
 Den europeiska offentliga sektorn är en massiv, underdigitaliserad marknad. Vi hjälper dig att nå dit.
 
--   Aktiv verksamhet i Sverige, Finland och Danmark idag
+-   Aktiv verksamhet i Sverige, Finland, Danmark och Storbritannien idag
 -   Marknadsinformation och regulatorisk kartläggning för europeisk expansion
 -   Juridisk expertis för nya jurisdiktioner och offentlig upphandling
 -   Lokalisering: språk, marknadsföring och kulturell anpassning

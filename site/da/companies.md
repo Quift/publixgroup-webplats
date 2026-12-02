@@ -45,7 +45,7 @@ Harri Tanner
 
 CEO
 
-Helsinki, Finland [aspicore.com](https://aspicore.com/)
+Espoo, Finland [aspicore.com](https://aspicore.com/)
 
 Vikardækning i sundhedssektoren
 
@@ -57,7 +57,7 @@ Janne Salmi
 
 Medstifter & CEO
 
-Helsinki, Finland [sotender.fi](https://sotender.fi/)
+Björneborg, Finland [sotender.fi](https://sotender.fi/)
 
 Kriminalitetsforebyggelse
 

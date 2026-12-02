@@ -81,7 +81,7 @@ En marknadsledare inom ansökningshanteringssystem för stiftelser, vilket stär
 
 ## PubliX Group välkomnar Tidvis
 
-Stärker digitala omsorgslösningar i Norden: Tidvis utvecklar plattformar för socialtjänsten och hjälper kommuner att hantera ärenden och regelefterlevnad.
+Stärker digitala omsorgslösningar i Norden: Tidvis utvecklar verksamhetssystemet för svenska assistans- och LSS-anordnare, med schemaläggning, tidrapportering, lön och dokumentation.
 
 [Läs mer](https://publixgroup.io/sv/news/tidvis.html)
 

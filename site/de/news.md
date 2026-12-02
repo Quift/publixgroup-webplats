@@ -81,7 +81,7 @@ Ein Marktführer im Bereich von Bewerbungsmanagementsystemen für Stiftungen, de
 
 ## PubliX Group begrüßt Tidvis
 
-Stärkung digitaler Pflegelösungen in Skandinavien: Tidvis entwickelt Plattformen für Sozialdienste, die Kommunen bei der Fallbearbeitung und Compliance unterstützen.
+Stärkung digitaler Pflegelösungen in Skandinavien: Tidvis entwickelt die Branchensoftware für schwedische Anbieter persönlicher Assistenz und LSS-Leistungen, mit Dienstplanung, Zeiterfassung, Lohnabrechnung und Dokumentation.
 
 [Mehr lesen](https://publixgroup.io/de/news/tidvis.html)
 

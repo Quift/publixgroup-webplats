@@ -1,6 +1,6 @@
 ---
 title: "PubliX Group welcomes Tidvis"
-description: "Strengthening digital care solutions in the Nordics: Tidvis develops platforms for social services, helping municipalities manage case work and compliance."
+description: "Strengthening digital care solutions in the Nordics: Tidvis develops the operations system for Swedish personal assistance and LSS providers, covering scheduling, time reporting, payroll and documentation."
 url: https://publixgroup.io/news/tidvis.html
 language: en
 ---
@@ -9,7 +9,7 @@ August 25, 2025 Acquisition
 
 # PubliX Group welcomes Tidvis
 
-Strengthening digital care solutions in the Nordics: Tidvis develops platforms for social services, helping municipalities manage case work and compliance.
+Strengthening digital care solutions in the Nordics: Tidvis develops the operations system for Swedish personal assistance and LSS providers, covering scheduling, time reporting, payroll and documentation.
 
 STOCKHOLM, 25 August 2025 — PubliX Group has acquired Tidvis, its first portfolio company. Tidvis, founded in 2012, provides an integrated business system for the Swedish social care sector, serving personal assistance providers and organisations working under LSS.
 

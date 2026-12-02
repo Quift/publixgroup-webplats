@@ -15,7 +15,7 @@ Wir arbeiten partnerschaftlich mit Gründern zusammen, die großartige Software 
 
 [Warum Gründer sich für PubliX entscheiden](https://publixgroup.io/de/why-publix.html)
 
-6 gründergeführte Unternehmen bereits in der Gruppe
+7 gründergeführte Unternehmen bereits in der Gruppe
 
 ~100
 
@@ -29,11 +29,11 @@ Finnische Wohlfahrtsregionen
 
 Dänische Kunden im öffentlichen Sektor
 
-70+
+80+
 
 Mitarbeiter in der gesamten Gruppe
 
-SEK 120M+
+SEK 140M+
 
 Jahresumsatz
 
@@ -132,11 +132,11 @@ Bereit, über Ihren Heimatmarkt hinaus zu wachsen?
 
 Ihr Produkt funktioniert in Ihrem Heimatmarkt. Es könnte in ganz Europa funktionieren. Aber internationale Expansion erfordert **Marktkenntnisse, juristisches Fachwissen und Lokalisierungsfähigkeiten**, die schwer von Grund auf aufzubauen sind.
 
-PubliX verfügt bereits über eine **pan-nordische Präsenz** und expandiert derzeit in Nordeuropa, die britische und die DACH-Region. Wir bringen Marktinformationen, rechtliche Rahmenbedingungen, Sprachkenntnisse und Marketingexpertise ein, die es unseren Unternehmen ermöglichen, in neuen Märkten erfolgreich zu starten.
+PubliX verfügt bereits über eine **pan-nordische Präsenz** und ein Unternehmen in Großbritannien und expandiert weiter nach Nordeuropa und in die DACH-Region. Wir bringen Marktinformationen, rechtliche Rahmenbedingungen, Sprachkenntnisse und Marketingexpertise ein, die es unseren Unternehmen ermöglichen, in neuen Märkten erfolgreich zu starten.
 
 Der europäische öffentliche Sektor ist ein riesiger, unterdigitalisierter Markt. Wir helfen Ihnen, dorthin zu gelangen.
 
--   Aktive Aktivitäten heute in Schweden, Finnland und Dänemark
+-   Aktive Aktivitäten heute in Schweden, Finnland, Dänemark und Großbritannien
 -   Marktintelligenz und regulatorisches Mapping für die europäische Expansion
 -   Rechtliche Expertise für neue Gerichtsbarkeiten und das öffentliche Beschaffungswesen
 -   Lokalisierung: Sprache, Marketing und kulturelle Anpassung

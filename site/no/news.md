@@ -81,7 +81,7 @@ En markedsleder innen søknadshåndteringssystemer for stiftelser, noe som styrk
 
 ## PubliX Group ønsker Tidvis velkommen
 
-Styrker digitale omsorgsløsninger i Norden: Tidvis utvikler plattformer for sosiale tjenester som hjelper kommuner med saksbehandling og etterlevelse.
+Styrker digitale omsorgsløsninger i Norden: Tidvis utvikler driftssystemet for svenske leverandører av personlig assistanse og LSS, med turnusplanlegging, timeregistrering, lønn og dokumentasjon.
 
 [Les mer](https://publixgroup.io/no/news/tidvis.html)
 

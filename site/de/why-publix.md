@@ -27,11 +27,11 @@ Finnische Wohlfahrtsregionen
 
 Dänische Kunden im öffentlichen Sektor
 
-70+
+80+
 
 Mitarbeiter in der gesamten Gruppe
 
-SEK 120M+
+SEK 140M+
 
 Jahresumsatz
 
