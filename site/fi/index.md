@@ -5,6 +5,8 @@ url: https://publixgroup.io/fi/
 language: fi
 ---
 
+[Uutta PubliX Group ostaa Elected Technologiesin ja laajentuu Isoon-Britanniaan](https://publixgroup.io/fi/news/elected-technologies.html)
+
 Mikä estää yritystäsi nousemasta seuraavalle tasolle?
 
 # Kasvualusta _julkisen sektorin SaaS-perustajille_

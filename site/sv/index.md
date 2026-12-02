@@ -5,6 +5,8 @@ url: https://publixgroup.io/sv/
 language: sv
 ---
 
+[Nyhet PubliX Group förvärvar Elected Technologies och tar steget in i Storbritannien](https://publixgroup.io/sv/news/elected-technologies.html)
+
 Vad håller ditt bolag tillbaka från nästa nivå?
 
 # Tillväxtplattformen för _SaaS-grundare inom offentliga tjänster_

@@ -5,6 +5,8 @@ url: https://publixgroup.io/
 language: en
 ---
 
+[New PubliX Group acquires Elected Technologies and enters the UK](https://publixgroup.io/news/elected-technologies.html)
+
 What's holding your company back from its next level?
 
 # The growth platform for _SaaS founders in public services_

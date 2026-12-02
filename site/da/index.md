@@ -5,6 +5,8 @@ url: https://publixgroup.io/da/
 language: da
 ---
 
+[Nyhed PubliX Group opkøber Elected Technologies og træder ind i Storbritannien](https://publixgroup.io/da/news/elected-technologies.html)
+
 Hvad afholder din virksomhed fra at nå det næste niveau?
 
 # Vækstplatformen for _SaaS-stiftere i offentlige tjenester_

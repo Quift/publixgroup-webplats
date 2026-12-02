@@ -22,6 +22,20 @@
 .hero__proof-logo + .hero__proof-logo { margin-left: -8px; }
 .hero__proof-logo img { width: 100%; height: 100%; object-fit: cover; }
 
+/* News pill above the eyebrow: links to the latest press release (hero.news_* in content JSON) */
+.hero__news { display: flex; width: fit-content; max-width: 100%; align-items: center; gap: 10px;
+  margin-bottom: 20px; padding: 5px 14px 5px 5px; border: 1px solid var(--border-default); border-radius: var(--radius-pill);
+  background: var(--surface-card); color: var(--text-body); font-size: var(--fs-caption); line-height: 1.35;
+  text-decoration: none; transition: border-color var(--dur-fast) var(--ease-standard), background-color var(--dur-fast) var(--ease-standard); }
+.hero__news:hover { border-color: var(--azure-300); background: var(--surface-accent-soft); }
+.hero__news:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.hero__news-tag { flex-shrink: 0; padding: 3px 10px; border-radius: var(--radius-pill); background: var(--azure-600); color: var(--text-inverse);
+  font-family: var(--font-display); font-weight: 700; font-size: 11px; line-height: 16px; text-transform: uppercase;
+  letter-spacing: var(--ls-overline); }
+.hero__news-text { min-width: 0; }
+.hero__news .ph { flex-shrink: 0; color: var(--azure-600); transition: transform var(--dur-fast) var(--ease-standard); }
+.hero__news:hover .ph { transform: translateX(2px); }
+
 /* Hero visual (team photo) */
 .hero__visual { display: flex; align-items: center; justify-content: center; }
 .hero__image { width: 100%; border-radius: var(--radius-xl); box-shadow: var(--shadow-xl);
@@ -148,6 +162,11 @@
 }
 @media (max-width: 560px) {
   .usp__cards { grid-template-columns: 1fr; }
+  /* Texten bryts på 2–3 rader: helt rund pill ser då konstig ut. Mjukare hörn,
+     etiketten i linje med första raden, pilen centrerad. */
+  .hero__news { align-items: flex-start; gap: 8px; padding: 6px 12px 6px 6px; border-radius: var(--radius-lg); }
+  .hero__news-text { padding-top: 2px; }
+  .hero__news .ph { align-self: center; }
   .hero__actions { flex-direction: column; }
   .hero__title { font-size: var(--fs-h1); }
   .form-row { grid-template-columns: 1fr; }
