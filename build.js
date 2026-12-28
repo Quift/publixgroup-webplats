@@ -12,7 +12,7 @@
 // Reserverade (beräknade) nycklar, versaler:
 //   {{LANG}}            språkkod (en, sv, da, no, fi, de)
 //   {{R}}               relativt prefix till site-root ('' | '../' | '../../')
-//   {{PAGE_URL}}        absolut URL till aktuell sidvariant
+//   {{PAGE_URL}}        kanonisk URL till aktuell sidvariant, utan .html (se publicUrl)
 //   {{HREFLANG_BLOCK}}  <link rel="alternate" hreflang …> + x-default
 //   {{LANG_BTN}}        flagga+kod för aktivt språk i dropdown-knappen
 //   {{LANG_MENU}}       dropdown-menyns <a>-rader med korrekta relativa hrefs
@@ -89,13 +89,20 @@ function lookup(obj, dotted) {
 
 // ---------- computed keys ----------
 
+// Kanonisk, publik URL. Netlify skriver om interna länkar till adresser utan .html
+// (/news.html -> /news), så canonical, hreflang, og:url, JSON-LD och sitemap måste
+// använda samma form. Annars pekar varje länkad sida ut en annan adress som kanonisk.
+// Samma regel finns i generate-sitemap.js.
+const publicUrl = url => url.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
+
 // pagePath: sidans path relativt språkroten, t.ex. 'contact.html' eller 'news/aspicore.html'
 function computed(lang, pagePath) {
   const depth = pagePath.split('/').length - 1; // news/x.html -> 1
   const up = '../'.repeat(depth);
   const R = (lang.dir ? '../' : '') + up; // från sv/news/x.html: '../../'
   const langPage = l => (l.dir ? l.dir + '/' : '') + pagePath;
-  const url = l => `${BASE_URL}/${langPage(l)}`;
+  const fileUrl = l => `${BASE_URL}/${langPage(l)}`;
+  const url = l => publicUrl(fileUrl(l));
 
   const hreflang = LANGS.map(l =>
     `<link rel="alternate" hreflang="${l.code}" href="${url(l)}">`
@@ -116,6 +123,7 @@ function computed(lang, pagePath) {
     LANG: lang.code,
     R,
     PAGE_URL: url(lang),
+    FILE_URL: fileUrl(lang), // med .html — bas för markdown-varianterna och llms.txt
     HREFLANG_BLOCK: hreflang,
     LANG_BTN: `${lang.flag} ${lang.label}`,
     LANG_MENU: menu,
@@ -240,7 +248,7 @@ function toMarkdown(html, pageUrl, lang) {
 // Inject JSON-LD + markdown alternate link, and derive the .md variant.
 function finalize(html, { page, content, lang, pagePath }) {
   html = perfPass(html, lang, pagePath);
-  const pageUrl = computed(lang, pagePath).PAGE_URL.replace(/index\.html$/, '');
+  const pageUrl = computed(lang, pagePath).FILE_URL.replace(/index\.html$/, '');
   const mdName = path.basename(pagePath).replace(/\.html$/, '.md');
   const hasMain = /<main\b/.test(html) && page !== '404';
   if (hasMain) {

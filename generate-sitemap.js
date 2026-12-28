@@ -70,7 +70,8 @@ function toUrl(filePath) {
   if (rel.endsWith("/index.html")) {
     return `${BASE}/${rel.slice(0, -"index.html".length)}`;
   }
-  return `${BASE}/${rel}`;
+  // utan .html — samma form som canonical (publicUrl i build.js)
+  return `${BASE}/${rel.replace(/\.html$/, "")}`;
 }
 
 const urls = walk(SITE_ROOT)

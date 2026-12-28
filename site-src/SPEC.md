@@ -19,7 +19,7 @@ site-src/
   (får innehålla taggar och entiteter; `&lt;`-escapade attributvärden behålls exakt som i källan).
 - Beräknade nycklar (versaler, tillhandahålls av build.js — definiera ALDRIG i JSON):
   - `{{LANG}}` språkkod · `{{R}}` relativt prefix till site-root (`''`/`../`/`../../`)
-  - `{{PAGE_URL}}` absolut URL för aktuell variant · `{{HREFLANG_BLOCK}}` hela hreflang-blocket inkl. x-default
+  - `{{PAGE_URL}}` kanonisk URL för aktuell variant (utan `.html`) · `{{HREFLANG_BLOCK}}` hela hreflang-blocket inkl. x-default
   - `{{LANG_BTN}}` t.ex. `🇬🇧 EN` · `{{LANG_MENU}}` dropdownens `<a>`-rader (12 spaces indrag)
 - Loopar: `{{#each lista}} … {{.fält}} … {{/each}}` där `lista` är en JSON-array av objekt.
 - Länkar till systersidor (`index.html`, `about.html`, …) är språkrelativa och skrivs UTAN prefix.

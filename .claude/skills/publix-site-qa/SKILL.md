@@ -189,7 +189,7 @@ for root, dirs, files in os.walk('site'):
         with open(os.path.join(root, fn)) as f2:
             if 'http-equiv="refresh"' in f2.read(): continue
         # Root index → '' i sitemap (som '/')
-        expected = rel if not rel.endswith('index.html') else rel[:-len('index.html')]
+        expected = rel[:-len('.html')] if not rel.endswith('index.html') else rel[:-len('index.html')]
         if expected not in locs and rel not in locs:
             print(f"NOT in sitemap: {rel}")
 EOF
